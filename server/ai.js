@@ -7,15 +7,20 @@ import { load, save } from './store.js';
 const SYSTEM = 'You write short launch taglines. Reply with exactly three lines, each under 12 words, no numbering, no quotes.';
 
 function mockTaglines(prompt) {
-  const words = String(prompt).replace(/[^\p{L}\p{N}\s-]/gu, ' ').split(/\s+/).filter((w) => w.length > 2);
-  const subject = words.slice(0, 3).join(' ') || 'your product';
+  // "A budgeting app for students" -> noun "budgeting app", audience "students".
+  const clean = String(prompt).replace(/[^\p{L}\p{N}\s-]/gu, ' ').replace(/\s+/g, ' ').trim();
+  const [head, audience] = clean.split(/\s+(?:for|that|to|which)\s+/i);
+  const noun = (head || '').replace(/^(a|an|the|my|our)\s+/i, '').split(' ').slice(0, 4).join(' ') || 'your product';
+  const Noun = noun[0].toUpperCase() + noun.slice(1);
   const h = crypto.createHash('sha256').update(String(prompt)).digest();
-  const openers = ['Meet', 'Say hello to', 'Built for', 'Finally,', 'Ship faster with'];
   const middles = ['the calm way to', 'one place to', 'a quieter way to', 'the shortest path to', 'everything you need to'];
   const ends = ['get real work done.', 'launch this week.', 'keep customers happy.', 'stop juggling tabs.', 'grow without the noise.'];
+  const first = audience
+    ? `${Noun} for ${audience.split(' ').slice(0, 4).join(' ')}: ${middles[h[1] % 5]} ${ends[h[2] % 5]}`
+    : `${['Meet', 'Say hello to', 'Ship faster with', 'Finally,'][h[0] % 4]} ${noun}: ${middles[h[1] % 5]} ${ends[h[2] % 5]}`;
   return [
-    `${openers[h[0] % 5]} ${subject}: ${middles[h[1] % 5]} ${ends[h[2] % 5]}`,
-    `${subject[0].toUpperCase()}${subject.slice(1)}, minus the busywork.`,
+    first,
+    `${Noun}, minus the busywork.`,
     `Less setup. More ${['momentum', 'focus', 'shipping', 'calm', 'customers'][h[3] % 5]}.`,
   ].join('\n');
 }
