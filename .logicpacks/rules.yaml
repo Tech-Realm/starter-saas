@@ -1,0 +1,29 @@
+version: 1
+protected:
+  - paths: ["server/billing.js", "server/billing/**"]
+    level: maintainer-review
+    why: Billing code moves money (checkout, webhook signature check, plan changes).
+  - paths: ["supabase/**"]
+    level: maintainer-review
+    why: Row level security policies guard every user's data.
+forbidden:
+  - name: no-hardcoded-keys
+    regex: "(sk_live_|rk_live_|pk_live_|sk-proj-|sk-[A-Za-z0-9]{20,}|whsec_[A-Za-z0-9]{20,}|eyJ[A-Za-z0-9_-]{30,}\\.)"
+    level: failure
+    why: Keys come from the environment or the LogicPacks vault only, never from code.
+  - name: new-dependency
+    pattern: new dependency
+    level: needs-approval
+    why: The template stays small; the providers are called with plain fetch.
+  - name: lockfile
+    pattern: lockfile change
+    level: warning
+required_checks:
+  - name: mock-flow
+    run: "npm test"
+  - name: build
+    run: "npm run build"
+limits: {max_files_changed: 30, max_lines: 1500}
+agents:
+  must_read: [make-it-look-great]
+  ask_before: [changing billing or the webhook check, adding a dependency, changing the plan limits]

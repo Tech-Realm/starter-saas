@@ -1,0 +1,75 @@
+version: 1
+kind: project
+code:
+  - id: tokens
+    path: web/src/nova.css
+    symbol: bg
+    lines: [26, 39]
+    sha256: 6c0719d99d22f90a39fee79585927e5ef9d7ac242269fc25b935a097127532fa
+    role: config
+  - id: pricing-tiers
+    path: web/src/Pricing.jsx
+    symbol: TIERS
+    lines: [2, 6]
+    sha256: bdbe636bc607da32d7dcc185a1b410e19520900d27481d3c8c25e5a1f11b8673
+    role: config
+  - id: pricing-table
+    path: web/src/Pricing.jsx
+    symbol: Pricing
+    lines: [8, 33]
+    sha256: 0da7288969c8ed80e32051baa9492f5f29bf8e541bb7ffd61319ace7acccb7c1
+    role: renders
+  - id: hero
+    path: web/src/Hero.jsx
+    symbol: Hero
+    lines: [5, 31]
+    sha256: 86fe9b9f9a7bf00a13d77b402c3116d55fa14e0f47d069d0b4d2deccd785b5e5
+    role: renders
+  - id: dot-field
+    path: web/src/dotfield.js
+    symbol: mountDotField
+    lines: [11, 81]
+    sha256: 524cb3cf5d259b3db61b30045aff8673dd1ac92a3aa2108987f2c906294619b8
+    role: renders
+  - id: mode-badges
+    path: web/src/ModeBadges.jsx
+    symbol: ModeBadges
+    lines: [5, 16]
+    sha256: 26b0ffa5aca8b730c441ebfca1b33c4fa37f7697232e32911e7762fe90b25fc5
+    role: renders
+  - id: dashboard
+    path: web/src/Dashboard.jsx
+    symbol: Dashboard
+    lines: [5, 130]
+    sha256: f716a1c061f4581f7c53c20b17b3c4816bb04416cec045fff45b4f0f7ff97136
+    role: renders
+screens:
+  - route: "/#/"
+    file: web/src/App.jsx
+    line: 27
+  - route: "/#/signup"
+    file: web/src/Auth.jsx
+    line: 4
+  - route: "/#/app"
+    file: web/src/Dashboard.jsx
+    line: 5
+  - route: "/mock-checkout/<session id>"
+    file: server/mock-checkout.js
+    line: 4
+flows:
+  - name: upgrade-to-pro
+    steps:
+      - Sign in as the demo user
+      - Write taglines until the Free limit (3) shows the plans
+      - Choose Pro, pay on the mock checkout page
+      - Back on the dashboard the plan card shows Pro
+    demo:
+      start: "./dev.sh"
+      url: "http://localhost:5173/#/signin"
+      seed: ".logicpacks/demo/supabase.json#usr_demo_0001"
+      action: "sign in demo@example.com / demo1234, write taglines, Upgrade to Pro, Pay"
+      expect: "plan card reads Pro, generations unlimited"
+services: [stripe, supabase, openai]
+verify:
+  - "npm test"
+  - "npm run build"

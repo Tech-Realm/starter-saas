@@ -1,0 +1,29 @@
+{
+  "name": "starter-saas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SaaS starter: Stripe, Supabase and OpenAI with built-in local mocks (runs with zero keys).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "./dev.sh",
+    "dev:web": "vite",
+    "dev:api": "node --watch-path=server server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node server/test.mjs",
+    "reset": "node server/reset.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vite": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

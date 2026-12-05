@@ -1,0 +1,35 @@
+protocol: "1.1"
+kind: repo
+name: starter-saas
+summary: SaaS starter (Vite + React, Express) with Stripe checkout, Supabase auth and an OpenAI feature; each runs live with a key or on a built-in local stateful mock.
+repo:
+  url: "https://github.com/Tech-Realm/starter-saas"
+  default_branch: main
+run:
+  setup: "npm install && npm run build"
+  start: "PORT=${PORT} node server/index.js"
+  port: 8787
+  health_url: "http://127.0.0.1:${PORT}/api/health"
+  health_timeout: 30
+services:
+  - name: stripe
+    provider: stripe
+    key: STRIPE_SECRET_KEY
+    hosts: [api.stripe.com]
+    base_url_env: STRIPE_API_BASE
+    modes: [real, mock]
+  - name: supabase
+    provider: supabase
+    key: SUPABASE_ANON_KEY
+    hosts: ["*.supabase.co"]
+    base_url_env: SUPABASE_URL
+    modes: [real, mock]
+  - name: openai
+    provider: openai
+    key: OPENAI_API_KEY
+    hosts: [api.openai.com]
+    base_url_env: OPENAI_BASE_URL
+    modes: [real, mock]
+demo: demo/
+rules: rules.yaml
+private_part: false
