@@ -1,29 +1,34 @@
 version: 1
 protected:
-  - paths: ["server/billing.js", "server/billing/**"]
+  - paths: ["backend/billing.py"]
     level: maintainer-review
-    why: Billing code moves money (checkout, webhook signature check, plan changes).
-  - paths: ["supabase/**"]
+    why: Billing decides who is on a paid plan; a real provider added here moves money.
+  - paths: ["backend/security.py"]
     level: maintainer-review
-    why: Row level security policies guard every user's data.
+    why: Password hashing, session tokens, rate limits and the demo reset live here.
+  - paths: ["backend/db.py"]
+    level: maintainer-review
+    why: Schema migrations run on every start against real user data.
 forbidden:
   - name: no-hardcoded-keys
     regex: "(sk_live_|rk_live_|pk_live_|sk-proj-|sk-[A-Za-z0-9]{20,}|whsec_[A-Za-z0-9]{20,}|eyJ[A-Za-z0-9_-]{30,}\\.)"
     level: failure
-    why: Keys come from the environment or the LogicPacks vault only, never from code.
+    why: Secrets come from the environment only, never from code.
+  - name: no-third-party-scripts
+    regex: "(https?:)?//(fonts\\.googleapis\\.com|fonts\\.gstatic\\.com|cdn\\.jsdelivr\\.net|unpkg\\.com|www\\.googletagmanager\\.com)"
+    level: failure
+    why: The strict Content-Security-Policy allows only this site's own files; fonts are self-hosted.
   - name: new-dependency
     pattern: new dependency
     level: needs-approval
-    why: The template stays small; the providers are called with plain fetch.
+    why: The template stays small (React and Vite; FastAPI and uvicorn). Nothing that needs a compiler on the backend.
   - name: lockfile
     pattern: lockfile change
     level: warning
 required_checks:
-  - name: mock-flow
+  - name: tests-and-build
     run: "npm test"
-  - name: build
-    run: "npm run build"
 limits: {max_files_changed: 30, max_lines: 1500}
 agents:
   must_read: [make-it-look-great]
-  ask_before: [changing billing or the webhook check, adding a dependency, changing the plan limits]
+  ask_before: [changing plans or limits, adding a billing or email provider, adding a dependency, changing the sizing tables, editing an existing migration]

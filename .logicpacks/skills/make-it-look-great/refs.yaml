@@ -2,74 +2,148 @@ version: 1
 kind: project
 code:
   - id: tokens
-    path: web/src/nova.css
-    symbol: bg
-    lines: [26, 39]
-    sha256: 6c0719d99d22f90a39fee79585927e5ef9d7ac242269fc25b935a097127532fa
+    path: frontend/src/styles.css
+    symbol: paper
+    lines: [7, 29]
+    sha256: 7a270e0bf8e2154ba58e90c743b888a6fde9cb8d572bdcfd952cd970291fcff5
     role: config
-  - id: pricing-tiers
-    path: web/src/Pricing.jsx
-    symbol: TIERS
-    lines: [2, 6]
-    sha256: bdbe636bc607da32d7dcc185a1b410e19520900d27481d3c8c25e5a1f11b8673
+  - id: fit-picture
+    path: frontend/src/components/Silhouette.jsx
+    symbol: Silhouette
+    lines: [46, 94]
+    sha256: 9ecccab081867ab83a22e29ade6f413efd53c32abed518ac4c22ac6d198e2d7e
+    role: renders
+  - id: garment-art
+    path: frontend/src/components/Silhouette.jsx
+    symbol: GARMENT_ART
+    lines: [12, 38]
+    sha256: db533e68d14739243282d4e0a8279675f089036afe4da22424f509c3962ff92b
     role: config
-  - id: pricing-table
-    path: web/src/Pricing.jsx
-    symbol: Pricing
-    lines: [8, 33]
-    sha256: 0da7288969c8ed80e32051baa9492f5f29bf8e541bb7ffd61319ace7acccb7c1
+  - id: size-ladder
+    path: frontend/src/components/Ladder.jsx
+    symbol: Ladder
+    lines: [5, 48]
+    sha256: 41b070a1e73fa6db64afe5b635a694ce2967ec60c4b6f48121c65f5ddeac9705
     role: renders
-  - id: hero
-    path: web/src/Hero.jsx
-    symbol: Hero
-    lines: [5, 31]
-    sha256: 86fe9b9f9a7bf00a13d77b402c3116d55fa14e0f47d069d0b4d2deccd785b5e5
+  - id: result-view
+    path: frontend/src/components/ResultView.jsx
+    symbol: ResultView
+    lines: [40, 101]
+    sha256: 826cdf159c526ff5f5906fd8548addabe13f1f7789f45c2b3bf45a2a838740aa
     role: renders
-  - id: dot-field
-    path: web/src/dotfield.js
-    symbol: mountDotField
-    lines: [11, 81]
-    sha256: 524cb3cf5d259b3db61b30045aff8673dd1ac92a3aa2108987f2c906294619b8
+  - id: plan-cards
+    path: frontend/src/pages/Home.jsx
+    symbol: PlanCards
+    lines: [9, 31]
+    sha256: 18356b8652cd72f78c46740eb9593823f75fbb68824a7b5e84c6f092e3433b4a
     role: renders
-  - id: mode-badges
-    path: web/src/ModeBadges.jsx
-    symbol: ModeBadges
-    lines: [5, 16]
-    sha256: 26b0ffa5aca8b730c441ebfca1b33c4fa37f7697232e32911e7762fe90b25fc5
+  - id: app-shell
+    path: frontend/src/App.jsx
+    symbol: Shell
+    lines: [108, 151]
+    sha256: 35a4ccc75397026c73f6d03abce9a22925687bd4844bbb6de703d85d67c21889
     role: renders
-  - id: dashboard
-    path: web/src/Dashboard.jsx
-    symbol: Dashboard
-    lines: [5, 130]
-    sha256: f716a1c061f4581f7c53c20b17b3c4816bb04416cec045fff45b4f0f7ff97136
-    role: renders
+  - id: csp
+    path: frontend/vite.config.js
+    symbol: csp
+    lines: [8, 42]
+    sha256: 7279ee23e0e5d4d1363a2dca27800978c6e3525e25caec1d885b0f4b1d8aa423
+    role: config
+  - id: sizing-garments
+    path: backend/sizing.py
+    symbol: GARMENTS
+    lines: [43, 49]
+    sha256: 839597858822e515354f3d61d94cdf96e5069cd509bedfc84c71789bc2152d14
+    role: config
+  - id: sizing-recommend
+    path: backend/sizing.py
+    symbol: recommend
+    lines: [250, 299]
+    sha256: f8dfd34809e21db6dbdb917bcc3c0041cb908309d52a921b6832b7337b9f0517
+    role: other
+  - id: plans
+    path: backend/billing.py
+    symbol: PLANS
+    lines: [35, 40]
+    sha256: 60be8af976bb81a7fe9fce75a086ac436ee06555c6816c5f9937126471a47c29
+    role: config
+  - id: create-check
+    path: backend/main.py
+    symbol: create_check
+    lines: [676, 706]
+    sha256: ba550fd792beb046c9a6b3b68df4d7912f203c7b8c8443bfeb2d72c68ebf5bcb
+    role: route
+  - id: flow-test
+    path: backend/tests/test_flow.py
+    symbol: test_full_journey
+    lines: [11, 182]
+    sha256: 6e7dedcb4f7dc719defcd88b100dcb01f16442426b221adbec437093761d1e1d
+    role: test
 screens:
   - route: "/#/"
-    file: web/src/App.jsx
-    line: 27
+    file: frontend/src/pages/Home.jsx
+    line: 33
   - route: "/#/signup"
-    file: web/src/Auth.jsx
-    line: 4
+    file: frontend/src/pages/Auth.jsx
+    line: 35
+  - route: "/#/login"
+    file: frontend/src/pages/Auth.jsx
+    line: 60
   - route: "/#/app"
-    file: web/src/Dashboard.jsx
-    line: 5
-  - route: "/mock-checkout/<session id>"
-    file: server/mock-checkout.js
-    line: 4
+    file: frontend/src/pages/Dashboard.jsx
+    line: 21
+  - route: "/#/app/profiles/new"
+    file: frontend/src/pages/Profiles.jsx
+    line: 63
+  - route: "/#/app/new"
+    file: frontend/src/pages/NewCheck.jsx
+    line: 9
+  - route: "/#/app/checks/<id>"
+    file: frontend/src/pages/CheckPage.jsx
+    line: 9
+  - route: "/#/app/history"
+    file: frontend/src/pages/History.jsx
+    line: 6
+  - route: "/#/app/compare"
+    file: frontend/src/pages/Compare.jsx
+    line: 9
+  - route: "/#/app/charts"
+    file: frontend/src/pages/Charts.jsx
+    line: 99
+  - route: "/#/app/billing"
+    file: frontend/src/pages/Billing.jsx
+    line: 9
+  - route: "/#/app/checkout/<id>"
+    file: frontend/src/pages/Billing.jsx
+    line: 72
+  - route: "/#/app/settings"
+    file: frontend/src/pages/Settings.jsx
+    line: 16
+  - route: "/#/app/admin"
+    file: frontend/src/pages/Admin.jsx
+    line: 23
 flows:
-  - name: upgrade-to-pro
+  - name: first-size-check
     steps:
-      - Sign in as the demo user
-      - Write taglines until the Free limit (3) shows the plans
-      - Choose Pro, pay on the mock checkout page
-      - Back on the dashboard the plan card shows Pro
+      - Sign up with any email and a password of 8 or more characters
+      - Add a profile (height, weight, then "Help me estimate" or your own measurements)
+      - Pick a garment, a brand chart and a fit, then "Get my size"
+      - The result shows the size, confidence, runner-up, fit picture, fit notes and size ladder
     demo:
       start: "./dev.sh"
-      url: "http://localhost:5173/#/signin"
-      seed: ".logicpacks/demo/supabase.json#usr_demo_0001"
-      action: "sign in demo@example.com / demo1234, write taglines, Upgrade to Pro, Pay"
-      expect: "plan card reads Pro, generations unlimited"
-services: [stripe, supabase, openai]
+      url: "http://localhost:5310/#/signup"
+      action: "create an account, add a profile, run a shirt check against Calder & Pike"
+      expect: "a result page with a size letter, a confidence level and coloured fit bands"
+  - name: upgrade-to-pro
+    steps:
+      - Open Plan and billing and choose Upgrade to Pro
+      - Pay on the test checkout (no card data is asked for)
+      - The plan reads Pro, an invoice is listed, compare and custom charts unlock
+    demo:
+      start: "./dev.sh"
+      url: "http://localhost:5310/#/app/billing"
+      action: "Upgrade to Pro, then Pay (test)"
+      expect: "receipt page, plan card reads Pro"
+services: []
 verify:
   - "npm test"
-  - "npm run build"
