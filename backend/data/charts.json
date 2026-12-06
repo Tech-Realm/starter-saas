@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "units": "cm",
+  "note": "Invented sample charts for made-up brands. Every range is the BODY measurement (cm) a size is cut for. Replace them with your own.",
+  "brands": [
+    {
+      "id": "loomhaven",
+      "name": "Loomhaven Basics",
+      "range": "unisex",
+      "blurb": "Sample brand. Everyday jersey on an easy, regular block.",
+      "charts": {
+        "tee": {"sizes": [
+          {"label": "XS", "chest": [80, 86], "waist": [67, 73], "shoulder": [39.5, 41.1], "height": [160, 172]},
+          {"label": "S", "chest": [86, 92], "waist": [73, 79], "shoulder": [41.1, 42.7], "height": [164, 176]},
+          {"label": "M", "chest": [92, 98], "waist": [79, 85], "shoulder": [42.7, 44.3], "height": [168, 180]},
+          {"label": "L", "chest": [98, 104], "waist": [85, 91], "shoulder": [44.3, 45.9], "height": [172, 184]},
+          {"label": "XL", "chest": [104, 110], "waist": [91, 97], "shoulder": [45.9, 47.5], "height": [176, 188]},
+          {"label": "XXL", "chest": [110, 116], "waist": [97, 103], "shoulder": [47.5, 49.1], "height": [180, 192]}
+        ]},
+        "shirt": {"sizes": [
+          {"label": "XS", "chest": [81, 87], "waist": [69, 75], "shoulder": [40.0, 41.6], "height": [161, 173]},
+          {"label": "S", "chest": [87, 93], "waist": [75, 81], "shoulder": [41.6, 43.2], "height": [165, 177]},
+          {"label": "M", "chest": [93, 99], "waist": [81, 87], "shoulder": [43.2, 44.8], "height": [169, 181]},
+          {"label": "L", "chest": [99, 105], "waist": [87, 93], "shoulder": [44.8, 46.4], "height": [173, 185]},
+          {"label": "XL", "chest": [105, 111], "waist": [93, 99], "shoulder": [46.4, 48.0], "height": [177, 189]},
+          {"label": "XXL", "chest": [111, 117], "waist": [99, 105], "shoulder": [48.0, 49.6], "height": [181, 193]}
+        ]},
+        "jacket": {"sizes": [
+          {"label": "XS", "chest": [81, 87], "waist": [69, 75], "shoulder": [40.2, 41.8], "height": [160, 172]},
+          {"label": "S", "chest": [87, 93], "waist": [75, 81], "shoulder": [41.8, 43.4], "height": [164, 176]},
+          {"label": "M", "chest": [93, 99], "waist": [81, 87], "shoulder": [43.4, 45.0], "height": [168, 180]},
+          {"label": "L", "chest": [99, 105], "waist": [87, 93], "shoulder": [45.0, 46.6], "height": [172, 184]},
+          {"label": "XL", "chest": [105, 111], "waist": [93, 99], "shoulder": [46.6, 48.2], "height": [176, 188]},
+          {"label": "XXL", "chest": [111, 117], "waist": [99, 105], "shoulder": [48.2, 49.8], "height": [180, 192]}
+        ]}
+      }
+    },
+    {
+      "id": "calderpike",
+      "name": "Calder & Pike",
+      "range": "mens",
+      "blurb": "Sample brand. Menswear tailoring that runs trim through the waist.",
+      "charts": {
+        "tee": {"sizes": [
+          {"label": "S", "chest": [87, 92], "waist": [74, 79], "shoulder": [42.0, 43.4], "height": [168, 178]},
+          {"label": "M", "chest": [92, 97], "waist": [79, 84], "shoulder": [43.4, 44.8], "height": [172, 182]},
+          {"label": "L", "chest": [97, 102], "waist": [84, 89], "shoulder": [44.8, 46.2], "height": [176, 186]},
+          {"label": "XL", "chest": [102, 107], "waist": [89, 94], "shoulder": [46.2, 47.6], "height": [180, 190]},
+          {"label": "XXL", "chest": [107, 112], "waist": [94, 99], "shoulder": [47.6, 49.0], "height": [184, 194]}
+        ]},
+        "shirt": {"sizes": [
+          {"label": "S", "chest": [88, 93], "waist": [75, 80], "shoulder": [42.4, 43.8], "height": [168, 178]},
+          {"label": "M", "chest": [93, 98], "waist": [80, 85], "shoulder": [43.8, 45.2], "height": [172, 182]},
+          {"label": "L", "chest": [98, 103], "waist": [85, 90], "shoulder": [45.2, 46.6], "height": [176, 186]},
+          {"label": "XL", "chest": [103, 108], "waist": [90, 95], "shoulder": [46.6, 48.0], "height": [180, 190]},
+          {"label": "XXL", "chest": [108, 113], "waist": [95, 100], "shoulder": [48.0, 49.4], "height": [184, 194]}
+        ]},
+        "jacket": {"sizes": [
+          {"label": "46", "chest": [88, 92], "waist": [77, 81], "shoulder": [42.5, 43.6], "height": [167, 177]},
+          {"label": "48", "chest": [92, 96], "waist": [81, 85], "shoulder": [43.6, 44.7], "height": [170, 180]},
+          {"label": "50", "chest": [96, 100], "waist": [85, 89], "shoulder": [44.7, 45.8], "height": [173, 183]},
+          {"label": "52", "chest": [100, 104], "waist": [89, 93], "shoulder": [45.8, 46.9], "height": [176, 186]},
+          {"label": "54", "chest": [104, 108], "waist": [93, 97], "shoulder": [46.9, 48.0], "height": [179, 189]},
+          {"label": "56", "chest": [108, 112], "waist": [97, 101], "shoulder": [48.0, 49.1], "height": [182, 192]}
+        ]},
+        "jeans": {"sizes": [
+          {"label": "28", "waist": [70, 75], "hips": [87, 92], "inseam": [77, 84]},
+          {"label": "30", "waist": [75, 80], "hips": [92, 97], "inseam": [78, 85]},
+          {"label": "32", "waist": [80, 85], "hips": [97, 102], "inseam": [79, 86]},
+          {"label": "34", "waist": [85, 90], "hips": [102, 107], "inseam": [80, 87]},
+          {"label": "36", "waist": [90, 95], "hips": [107, 112], "inseam": [81, 88]},
+          {"label": "38", "waist": [95, 100], "hips": [112, 117], "inseam": [82, 89]}
+        ]}
+      }
+    },
+    {
+      "id": "marrowvale",
+      "name": "Marrowvale",
+      "range": "womens",
+      "blurb": "Sample brand. Womenswear with a defined waist.",
+      "charts": {
+        "tee": {"sizes": [
+          {"label": "XXS", "chest": [75, 80], "waist": [58, 63], "shoulder": [35.2, 36.2], "height": [152.0, 163.0]},
+          {"label": "XS", "chest": [80, 85], "waist": [63, 68], "shoulder": [36.2, 37.2], "height": [155.5, 166.5]},
+          {"label": "S", "chest": [85, 90], "waist": [68, 73], "shoulder": [37.2, 38.2], "height": [159.0, 170.0]},
+          {"label": "M", "chest": [90, 95], "waist": [73, 78], "shoulder": [38.2, 39.2], "height": [162.5, 173.5]},
+          {"label": "L", "chest": [95, 100], "waist": [78, 83], "shoulder": [39.2, 40.2], "height": [166.0, 177.0]},
+          {"label": "XL", "chest": [100, 105], "waist": [83, 88], "shoulder": [40.2, 41.2], "height": [169.5, 180.5]}
+        ]},
+        "shirt": {"sizes": [
+          {"label": "XXS", "chest": [76, 81], "waist": [59, 64], "shoulder": [35.4, 36.4], "height": [152.0, 163.0]},
+          {"label": "XS", "chest": [81, 86], "waist": [64, 69], "shoulder": [36.4, 37.4], "height": [155.5, 166.5]},
+          {"label": "S", "chest": [86, 91], "waist": [69, 74], "shoulder": [37.4, 38.4], "height": [159.0, 170.0]},
+          {"label": "M", "chest": [91, 96], "waist": [74, 79], "shoulder": [38.4, 39.4], "height": [162.5, 173.5]},
+          {"label": "L", "chest": [96, 101], "waist": [79, 84], "shoulder": [39.4, 40.4], "height": [166.0, 177.0]},
+          {"label": "XL", "chest": [101, 106], "waist": [84, 89], "shoulder": [40.4, 41.4], "height": [169.5, 180.5]}
+        ]},
+        "dress": {"sizes": [
+          {"label": "XXS", "chest": [75, 80], "waist": [58, 63], "hips": [83, 88], "height": [152.0, 163.0]},
+          {"label": "XS", "chest": [80, 85], "waist": [63, 68], "hips": [88, 93], "height": [155.5, 166.5]},
+          {"label": "S", "chest": [85, 90], "waist": [68, 73], "hips": [93, 98], "height": [159.0, 170.0]},
+          {"label": "M", "chest": [90, 95], "waist": [73, 78], "hips": [98, 103], "height": [162.5, 173.5]},
+          {"label": "L", "chest": [95, 100], "waist": [78, 83], "hips": [103, 108], "height": [166.0, 177.0]},
+          {"label": "XL", "chest": [100, 105], "waist": [83, 88], "hips": [108, 113], "height": [169.5, 180.5]}
+        ]},
+        "jacket": {"sizes": [
+          {"label": "XXS", "chest": [76, 81], "waist": [60, 65], "shoulder": [35.8, 36.8], "height": [152.0, 163.0]},
+          {"label": "XS", "chest": [81, 86], "waist": [65, 70], "shoulder": [36.8, 37.8], "height": [155.5, 166.5]},
+          {"label": "S", "chest": [86, 91], "waist": [70, 75], "shoulder": [37.8, 38.8], "height": [159.0, 170.0]},
+          {"label": "M", "chest": [91, 96], "waist": [75, 80], "shoulder": [38.8, 39.8], "height": [162.5, 173.5]},
+          {"label": "L", "chest": [96, 101], "waist": [80, 85], "shoulder": [39.8, 40.8], "height": [166.0, 177.0]},
+          {"label": "XL", "chest": [101, 106], "waist": [85, 90], "shoulder": [40.8, 41.8], "height": [169.5, 180.5]}
+        ]},
+        "jeans": {"sizes": [
+          {"label": "24", "waist": [56, 61], "hips": [83, 88], "inseam": [71, 78]},
+          {"label": "26", "waist": [61, 66], "hips": [88, 93], "inseam": [72, 79]},
+          {"label": "28", "waist": [66, 71], "hips": [93, 98], "inseam": [73, 80]},
+          {"label": "30", "waist": [71, 76], "hips": [98, 103], "inseam": [74, 81]},
+          {"label": "32", "waist": [76, 81], "hips": [103, 108], "inseam": [75, 82]},
+          {"label": "34", "waist": [81, 86], "hips": [108, 113], "inseam": [76, 83]}
+        ]}
+      }
+    },
+    {
+      "id": "kettleblue",
+      "name": "Kettleblue Denim",
+      "range": "unisex",
+      "blurb": "Sample brand. Rigid denim in waist sizes, cut roomy at the hip.",
+      "charts": {
+        "jeans": {"sizes": [
+          {"label": "28", "waist": [69, 72], "hips": [89, 92], "inseam": [76.0, 84.0]},
+          {"label": "29", "waist": [72, 75], "hips": [92, 95], "inseam": [76.8, 84.8]},
+          {"label": "30", "waist": [75, 78], "hips": [95, 98], "inseam": [77.6, 85.6]},
+          {"label": "31", "waist": [78, 81], "hips": [98, 101], "inseam": [78.4, 86.4]},
+          {"label": "32", "waist": [81, 84], "hips": [101, 104], "inseam": [79.2, 87.2]},
+          {"label": "33", "waist": [84, 87], "hips": [104, 107], "inseam": [80.0, 88.0]},
+          {"label": "34", "waist": [87, 91], "hips": [107, 111], "inseam": [80.8, 88.8]},
+          {"label": "36", "waist": [91, 96], "hips": [111, 116], "inseam": [81.6, 89.6]},
+          {"label": "38", "waist": [96, 101], "hips": [116, 121], "inseam": [82.4, 90.4]}
+        ]},
+        "jacket": {"sizes": [
+          {"label": "S", "chest": [86, 93], "waist": [75, 82], "shoulder": [41.0, 42.8], "height": [162, 175]},
+          {"label": "M", "chest": [93, 100], "waist": [82, 89], "shoulder": [42.8, 44.6], "height": [167, 180]},
+          {"label": "L", "chest": [100, 107], "waist": [89, 96], "shoulder": [44.6, 46.4], "height": [172, 185]},
+          {"label": "XL", "chest": [107, 114], "waist": [96, 103], "shoulder": [46.4, 48.2], "height": [177, 190]}
+        ]}
+      }
+    },
+    {
+      "id": "fennick",
+      "name": "Fennick Atelier",
+      "range": "womens",
+      "blurb": "Sample brand. Numeric sizing in small 4 cm steps.",
+      "charts": {
+        "dress": {"sizes": [
+          {"label": "34", "chest": [77, 81], "waist": [59, 63], "hips": [86, 90], "height": [156.0, 167.0]},
+          {"label": "36", "chest": [81, 85], "waist": [63, 67], "hips": [90, 94], "height": [158.5, 169.5]},
+          {"label": "38", "chest": [85, 89], "waist": [67, 71], "hips": [94, 98], "height": [161.0, 172.0]},
+          {"label": "40", "chest": [89, 93], "waist": [71, 75], "hips": [98, 102], "height": [163.5, 174.5]},
+          {"label": "42", "chest": [93, 97], "waist": [75, 79], "hips": [102, 106], "height": [166.0, 177.0]},
+          {"label": "44", "chest": [97, 101], "waist": [79, 83], "hips": [106, 110], "height": [168.5, 179.5]},
+          {"label": "46", "chest": [101, 105], "waist": [83, 87], "hips": [110, 114], "height": [171.0, 182.0]}
+        ]},
+        "shirt": {"sizes": [
+          {"label": "34", "chest": [77, 81], "waist": [59, 63], "shoulder": [35.6, 36.4], "height": [156.0, 167.0]},
+          {"label": "36", "chest": [81, 85], "waist": [63, 67], "shoulder": [36.4, 37.2], "height": [158.5, 169.5]},
+          {"label": "38", "chest": [85, 89], "waist": [67, 71], "shoulder": [37.2, 38.0], "height": [161.0, 172.0]},
+          {"label": "40", "chest": [89, 93], "waist": [71, 75], "shoulder": [38.0, 38.8], "height": [163.5, 174.5]},
+          {"label": "42", "chest": [93, 97], "waist": [75, 79], "shoulder": [38.8, 39.6], "height": [166.0, 177.0]},
+          {"label": "44", "chest": [97, 101], "waist": [79, 83], "shoulder": [39.6, 40.4], "height": [168.5, 179.5]},
+          {"label": "46", "chest": [101, 105], "waist": [83, 87], "shoulder": [40.4, 41.2], "height": [171.0, 182.0]}
+        ]},
+        "jacket": {"sizes": [
+          {"label": "34", "chest": [78, 82], "waist": [61, 65], "shoulder": [36.0, 36.8], "height": [156.0, 167.0]},
+          {"label": "36", "chest": [82, 86], "waist": [65, 69], "shoulder": [36.8, 37.6], "height": [158.5, 169.5]},
+          {"label": "38", "chest": [86, 90], "waist": [69, 73], "shoulder": [37.6, 38.4], "height": [161.0, 172.0]},
+          {"label": "40", "chest": [90, 94], "waist": [73, 77], "shoulder": [38.4, 39.2], "height": [163.5, 174.5]},
+          {"label": "42", "chest": [94, 98], "waist": [77, 81], "shoulder": [39.2, 40.0], "height": [166.0, 177.0]},
+          {"label": "44", "chest": [98, 102], "waist": [81, 85], "shoulder": [40.0, 40.8], "height": [168.5, 179.5]},
+          {"label": "46", "chest": [102, 106], "waist": [85, 89], "shoulder": [40.8, 41.6], "height": [171.0, 182.0]}
+        ]},
+        "jeans": {"sizes": [
+          {"label": "34", "waist": [58, 62], "hips": [86, 90], "inseam": [72.0, 79.0]},
+          {"label": "36", "waist": [62, 66], "hips": [90, 94], "inseam": [72.7, 79.7]},
+          {"label": "38", "waist": [66, 70], "hips": [94, 98], "inseam": [73.4, 80.4]},
+          {"label": "40", "waist": [70, 74], "hips": [98, 102], "inseam": [74.1, 81.1]},
+          {"label": "42", "waist": [74, 78], "hips": [102, 106], "inseam": [74.8, 81.8]},
+          {"label": "44", "waist": [78, 82], "hips": [106, 110], "inseam": [75.5, 82.5]},
+          {"label": "46", "waist": [82, 86], "hips": [110, 114], "inseam": [76.2, 83.2]}
+        ]}
+      }
+    }
+  ]
+}

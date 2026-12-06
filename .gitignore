@@ -7,7 +7,9 @@ dist/
 __pycache__/
 *.pyc
 .venv/
-data/*.db
+.pytest_cache/
+backend/data/*.db
+backend/data/*.db-*
 .lp-mock/
 .env.lp
 lp-run.sh
@@ -17,4 +19,3 @@ LOGICPACKS.md
 .logicpacks/private/
 .logicpacks/.state/
 # logicpacks:end
-data/
