@@ -1,27 +1,13 @@
 {
   "name": "starter-saas",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "SaaS starter: Stripe, Supabase and OpenAI with built-in local mocks (runs with zero keys).",
-  "type": "module",
+  "description": "Tapewise: a complete virtual sizing SaaS starter (React + FastAPI + SQLite). Runs with zero keys and zero third-party APIs.",
   "license": "MIT",
   "scripts": {
     "dev": "./dev.sh",
-    "dev:web": "vite",
-    "dev:api": "node --watch-path=server server/index.js",
-    "build": "vite build",
-    "start": "node server/index.js",
-    "test": "node server/test.mjs",
-    "reset": "node server/reset.mjs"
-  },
-  "dependencies": {
-    "express": "^5.1.0"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^6.0.0",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "vite": "^8.0.0"
+    "build": "npm --prefix frontend install --no-audit --no-fund && npm --prefix frontend run build",
+    "test": "sh scripts/test.sh"
   },
   "engines": {
     "node": ">=20.19"
