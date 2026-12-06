@@ -8,7 +8,7 @@ nothing to keep running. Tapewise, its brands and its size charts are fictional.
 
 ![Tapewise size result](docs/screenshot.png)
 
-Live demo: <DEMO_URL>
+Live demo: https://sizing.demo.logicpacks.io/
 
 Open as a pack: https://logicpacks.io/Tech-Realm/starter-saas
 
