@@ -216,6 +216,8 @@ def _confidence(best: dict, runner: dict | None, garment: str, estimated: Iterab
     reasons = []
     if runner and lead < 8:
         reasons.append(f"You are between {best['label']} and {runner['label']}: only {lead:.0f} points apart.")
+    elif runner and lead < 15:
+        reasons.append(f"{best['label']} edges out {runner['label']} by {lead:.0f} points.")
     elif runner:
         reasons.append(f"{best['label']} is a clear winner: {runner['label']} scores {lead:.0f} points lower.")
     guessed = [a["label"].lower() for a in best["areas"] if AREAS[a["area"]]["measure"] in estimated]
